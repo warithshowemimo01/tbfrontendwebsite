@@ -1,2 +1,9 @@
-# tbfrontendwebsite
-This project is a full-stack food ordering website built with React for the frontend and PHP for the backend, with full database integration for handling users, menus, and orders.  The repository is organized as a monorepo, allowing two developers to collaborate smoothly using separate branches
+# NiitEats + React + Vite
+
+Fullstack e-commerce website built with PHP, JWT, MySQL as the back end and React, CSS, and React Router on the frontend.
+
+This project uses React with Vite template, including HMR and ESLint setup.
+
+Plugins used:
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc)
